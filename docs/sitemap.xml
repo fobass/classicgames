@@ -1,11 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://fobass.github.io/classicgames/mahjong/</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://fobass.github.io/classicgames/solitaire/</loc></url>
-<url><loc>https://fobass.github.io/classicgames/mahjong/privacy.html</loc></url>
-<url><loc>https://fobass.github.io/classicgames/mahjong/terms.html</loc></url>
-<url><loc>https://fobass.github.io/classicgames/mahjong/ja/privacy.html</loc></url>
-<url><loc>https://fobass.github.io/classicgames/mahjong/ja/terms.html</loc></url>
-<url><loc>https://fobass.github.io/classicgames/mahjong/fr/privacy.html</loc></url>
-<url><loc>https://fobass.github.io/classicgames/mahjong/fr/terms.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://quiettablegames.net/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
+  </url>
+  <url><loc>https://quiettablegames.net/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
+  </url>
+  <url><loc>https://quiettablegames.net/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
+  </url>
+  <url><loc>https://quiettablegames.net/mahjong/</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/privacy.html</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/terms.html</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/ja/privacy.html</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/ja/terms.html</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/fr/privacy.html</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/fr/terms.html</loc></url>
+  <url><loc>https://quiettablegames.net/gamesclub/</loc></url>
+  <url><loc>https://quiettablegames.net/gamesclub/privacy.html</loc></url>
+  <url><loc>https://quiettablegames.net/gamesclub/terms.html</loc></url>
+  <url><loc>https://quiettablegames.net/solitaire/</loc></url>
+  <url><loc>https://quiettablegames.net/solitaire/privacy.html</loc></url>
+  <url><loc>https://quiettablegames.net/solitaire/terms.html</loc></url>
+  <url><loc>https://quiettablegames.net/salvo/</loc></url>
+  <url><loc>https://quiettablegames.net/salvo/privacy.html</loc></url>
+  <url><loc>https://quiettablegames.net/salvo/terms.html</loc></url>
 </urlset>
