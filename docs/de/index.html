@@ -329,7 +329,7 @@
   .compare thead th.ours{color:var(--green-2)}
   .compare td:first-child{color:var(--ink-soft);width:50%}
   .compare td:last-child{font-weight:600}
-  .compare td:last-child::before{content:"✓ ";color:var(--leaf)}
+  .compare td:last-child::before{content:"✓ ";content:"✓ " / "";color:var(--leaf)}
 
   /* audience */
   .people{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px;margin-bottom:84px}
@@ -365,13 +365,14 @@
   .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 22px;margin-bottom:12px}
   .faq summary{cursor:pointer;font:600 19px/1.4 var(--sans);padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
   .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--green-2)}
-  .faq details[open] summary::after{content:"–"}
+  .faq summary::after{content:"+";content:"+" / "";font-size:24px;line-height:1;color:var(--green-2)}
+  .faq details[open] summary::after{content:"–";content:"–" / ""}
   .faq details p{margin:0 0 18px;color:var(--ink-soft)}
 
   footer{border-top:1px solid var(--line);padding:36px 0 56px;color:var(--ink-soft);font-size:16px}
   footer .bar{align-items:flex-start}
   footer ul{list-style:none;margin:0;padding:0;display:flex;gap:20px;flex-wrap:wrap}
+  footer ul.foot-games{display:grid;gap:8px}
 
   @media (max-width: 860px){
     .hero{grid-template-columns:1fr;gap:32px;padding-top:24px}
@@ -408,8 +409,8 @@
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#" aria-label="Quiet Table Games, Startseite">
-      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+    <a class="brand" href="./" aria-label="Quiet Table Games, Startseite">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
         <rect x="4" y="6" width="22" height="28" rx="5" fill="#fffdf8" stroke="#1f4d3f" stroke-width="2"/>
         <rect x="14" y="4" width="22" height="28" rx="5" fill="#fffdf8" stroke="#1f4d3f" stroke-width="2"/>
         <circle cx="25" cy="18" r="5" fill="#d9788a"/>
@@ -426,7 +427,7 @@
         <li><a href="#contact">Kontakt</a></li>
         <li>
           <details class="lang">
-            <summary aria-label="Sprache">🌐 Deutsch</summary>
+            <summary aria-label="Sprache"><span aria-hidden="true">🌐</span> Deutsch</summary>
             <ul>
               <li><a href="../" hreflang="en" lang="en">English</a></li>
               <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
@@ -451,7 +452,7 @@
         <a class="cta" href="#games">Unsere Spiele <span aria-hidden="true">→</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
+        <svg viewBox="0 0 400 400" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stop-color="#e6ece8"/><stop offset="1" stop-color="#f4e6d2"/>
@@ -675,9 +676,11 @@
       <p style="margin:10px 0 0">Folge uns: <a href="https://www.instagram.com/quiettablegames/" rel="noopener">Instagram</a></p>
       <p style="margin:6px 0 0"><a href="https://www.facebook.com/share/g/14vEcXGN826/" rel="noopener">Komm in unsere Spielergruppe auf Facebook</a> – wöchentliche Rätsel und Tipps (meist auf Englisch).</p>
     </div>
-    <ul aria-label="Fußzeile">
-      <li><a href="../mahjong/">Mahjong Garden</a></li>
-      <li><a href="../mahjong/privacy.html">Datenschutz</a></li>
+    <ul aria-label="Fußzeile" class="foot-games">
+      <li><a href="../mahjong/">Mahjong Garden: Solitär</a> · <a href="../mahjong/privacy.html">Datenschutz</a></li>
+      <li><a href="../gamesclub/">Games Club: Solitär, Mahjong</a> · <a href="../gamesclub/privacy.html">Datenschutz</a></li>
+      <li><a href="../solitaire/">Solitär: Fireside Klondike</a> · <a href="../solitaire/privacy.html">Datenschutz</a></li>
+      <li><a href="../salvo/">Salvo: Schiffe versenken</a> · <a href="../salvo/privacy.html">Datenschutz</a></li>
       <li><a href="#faq">Fragen</a></li>
     </ul>
   </div>
