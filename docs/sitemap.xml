@@ -2,18 +2,40 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://quiettablegames.net/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
+  </url>
+  <url><loc>https://quiettablegames.net/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
+  </url>
+  <url><loc>https://quiettablegames.net/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
   <url><loc>https://quiettablegames.net/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
   <url><loc>https://quiettablegames.net/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>

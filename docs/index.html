@@ -8,6 +8,8 @@
 <meta name="theme-color" content="#1f4d3f">
 <link rel="canonical" href="https://quiettablegames.net/">
 <link rel="alternate" hreflang="en" href="https://quiettablegames.net/">
+<link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/">
+<link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/">
 <link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/">
 <link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/">
 <link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/">
@@ -183,7 +185,7 @@
           "name": "How do you make money without ads?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each game is fully playable without paying. If you enjoy one, you can unlock extra layouts and looks with a fair, clearly explained purchase. Hints, undo and the core game are never sold."
+            "text": "Each single game is fully playable without paying. If you enjoy one, you can unlock extra layouts and looks with a fair, clearly explained one-time purchase. Hints, undo and the core game are never sold. Games Club is a membership instead, and you can try it for a week first."
           }
         },
         {
@@ -424,6 +426,8 @@
             <summary aria-label="Language">🌐 English</summary>
             <ul>
               <li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
+              <li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li>
+              <li><a href="fr/" hreflang="fr" lang="fr">Français</a></li>
               <li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
               <li><a href="es/" hreflang="es" lang="es">Español</a></li>
             </ul>
@@ -490,7 +494,7 @@
 
     <section id="games" aria-labelledby="games-title">
       <h2 id="games-title">Our games</h2>
-      <p class="sub">Each one is fully playable without paying. If you love it, you can unlock more — once, fairly, and clearly explained.</p>
+      <p class="sub">Each single game is fully playable without paying. If you love it, you can unlock more — once, fairly, and clearly explained.</p>
 
       <div class="games">
         <article class="game featured" id="mahjong-garden" aria-labelledby="g-mahjong">
@@ -585,7 +589,7 @@
         <tbody>
           <tr><td>Ads are how they make money</td><td>No ads, and there never will be</td></tr>
           <tr><td>Timers, lives, "only 2 moves left"</td><td>Nothing rushes you</td></tr>
-          <tr><td>Hints and boosters for sale</td><td>Hints, undo and shuffles are free, forever</td></tr>
+          <tr><td>Hints and boosters for sale</td><td>Undo and shuffles are free, forever</td></tr>
           <tr><td>Data collected and shared</td><td>Nothing collected at all</td></tr>
           <tr><td>Some boards can't be won</td><td>Every board can be won</td></tr>
           <tr><td>Small pieces, busy screens</td><td>Big, clear pieces and calm colours</td></tr>
@@ -634,7 +638,7 @@
         </div>
         <div class="value">
           <h3>Fair, never pushy</h3>
-          <p>The whole game is playable for free. Hints, undo and shuffles are never sold. Extras are clearly explained.</p>
+          <p>Our single games are fully playable for free, and their hints, undo and shuffles are never sold. Extras are clearly explained.</p>
         </div>
         <div class="value">
           <h3>Never stuck</h3>
@@ -653,7 +657,7 @@
       <details><summary>Do you collect my data?</summary><p>No. Our games have no accounts, no analytics and no tracking. Your games and progress stay on your device, or in your own iCloud if you use it.</p></details>
       <details><summary>Can I play without the internet?</summary><p>Yes. Every game plays fully offline — at home, on a plane or on a train.</p></details>
       <details><summary>Are the games good for older players or tired eyes?</summary><p>Yes. We design for comfort: big, clear tiles and cards, large text, calm colours, no timers pushing you, and options like Large mode and colour-blind-safe colours.</p></details>
-      <details><summary>How do you make money without ads?</summary><p>Each game is fully playable without paying. If you enjoy one, you can unlock extra layouts and looks with a fair, clearly explained purchase. Hints, undo and the core game are never sold.</p></details>
+      <details><summary>How do you make money without ads?</summary><p>Each single game is fully playable without paying. If you enjoy one, you can unlock extra layouts and looks with a fair, clearly explained one-time purchase. Hints, undo and the core game are never sold. Games Club is a membership instead, and you can try it for a week first.</p></details>
       <details><summary>Can my family share a purchase?</summary><p>Yes. Purchases that unlock content support Apple Family Sharing, so one purchase can cover your family.</p></details>
       <details id="faq-club"><summary>Should I choose Games Club or a single game?</summary><p>If you love one game, take that one: Mahjong Garden, for example, is fully playable without paying, and a one-time purchase unlocks the rest. If you like to switch between games, Games Club puts several classics in one app with a single membership — and you can try it for a week first.</p></details>
     </section>
@@ -680,7 +684,9 @@
 /* Suggest (never force) the visitor's language. No cookies, no tracking: the choice
    is kept only in this browser. Keep `pages` in sync with the folders that exist. */
 (function(){
-  var pages={de:{url:'de/',text:'Diese Seite gibt es auch auf Deutsch →'},
+  var pages={ja:{url:'ja/',text:'このページは日本語でもご覧いただけます →'},
+             fr:{url:'fr/',text:'Cette page existe aussi en français →'},
+             de:{url:'de/',text:'Diese Seite gibt es auch auf Deutsch →'},
              es:{url:'es/',text:'Esta página también está en español →'}};
   try{ if(localStorage.getItem('qtg-lang-hint')==='no') return; }catch(e){}
   var langs=navigator.languages||[navigator.language||''];
