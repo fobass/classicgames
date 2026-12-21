@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiet Table Games｜広告のない、穏やかなクラシックゲーム</title>
+<title>Quiet Table Games｜広告なしの上海とソリティア</title>
 <meta name="description" content="Quiet Table Gamesは、iPhone・iPad向けの穏やかなクラシックゲームを作っています。上海、ソリティア、海戦ゲームを、大きく見やすい牌とカードで。広告なし、追跡なし、オフラインで遊べます。">
 <meta name="theme-color" content="#1f4d3f">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Quiet Table Games">
-<meta property="og:title" content="Quiet Table Games｜広告のない、穏やかなクラシックゲーム">
+<meta property="og:title" content="Quiet Table Games｜広告なしの上海とソリティア">
 <meta property="og:description" content="iPhone・iPad向けの上海、ソリティア、海戦ゲーム。大きく見やすい牌とカード。広告なし。追跡なし。オフラインで遊べます。">
 <meta property="og:url" content="https://quiettablegames.net/ja/">
 <meta property="og:locale" content="ja_JP">
@@ -224,6 +224,7 @@
     --green-2:#2f6b57;
     --leaf:#5fae8c;
     --blossom:#d9788a;
+    --blossom-ink:#a3455a;
     --gold:#c99a3b;
     --card:#fffdf8;
     --line:#ddd2bf;
@@ -261,7 +262,8 @@
   /* hero */
   .hero{padding:48px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
   .eyebrow{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-2);font-weight:600;margin:0 0 14px}
-  h1{font:600 clamp(40px,6vw,64px)/1.08 var(--serif);margin:0 0 20px;letter-spacing:-.5px}
+  h1,.tagline{font:600 clamp(40px,6vw,64px)/1.08 var(--serif);margin:0 0 20px;letter-spacing:-.5px}
+  h1.eyebrow{font-family:inherit;line-height:1.4}
   .lead{font-size:21px;color:var(--ink-soft);max-width:34ch;margin:0 0 28px}
   .cta{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:999px;font-size:18px}
   @media (prefers-color-scheme: dark){.cta{color:#0f1a16}}
@@ -297,7 +299,7 @@
   .featured .game-body{display:flex;flex-direction:column;gap:14px}
   .featured .shot img{width:100%;height:100%;object-fit:cover;display:block}
   .featured .shot{background:var(--paper-2);border-radius:18px;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
-  .badge{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blossom)}
+  .badge{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blossom-ink)}
 
   /* club banner */
   .club{background:#4a2238;color:#f6eef2;border-radius:32px;padding:48px;margin:-40px 0 84px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
@@ -337,7 +339,7 @@
   .person.main{background:var(--paper-2);border-color:transparent}
   .person h3{font:600 22px/1.3 var(--serif);margin:0 0 8px}
   .person p{margin:0;color:var(--ink-soft)}
-  .person .who{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blossom);margin-bottom:10px;display:block}
+  .person .who{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blossom-ink);margin-bottom:10px;display:block}
 
   /* deep-link highlight: /#mahjong-garden etc. */
   .game{scroll-margin-top:24px;transition:box-shadow .4s,border-color .4s}
@@ -446,8 +448,8 @@
   <div class="wrap">
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow">iPhone・iPad向けのクラシックゲーム</p>
-        <h1 id="hero-title"><span class="nw">静かな</span><span class="nw">ひとときに、</span><span class="nw">穏やかな</span><span class="nw">ゲームを。</span></h1>
+        <h1 id="hero-title" class="eyebrow">広告なしの、穏やかな上海とソリティア</h1>
+        <p class="tagline"><span class="nw">静かな</span><span class="nw">ひとときに、</span><span class="nw">穏やかな</span><span class="nw">ゲームを。</span></p>
         <p class="lead">上海、ソリティア、海戦ゲーム。大きく見やすい牌とカードで、広告なし、追跡なし、急かされることもありません。</p>
         <a class="cta" href="#games">ゲームを見る <span aria-hidden="true">→</span></a>
       </div>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://quiettablegames.net/</loc>
+  <url><loc>https://quiettablegames.net/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -8,7 +8,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/ja/</loc>
+  <url><loc>https://quiettablegames.net/ja/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -16,7 +16,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/fr/</loc>
+  <url><loc>https://quiettablegames.net/fr/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -24,7 +24,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/de/</loc>
+  <url><loc>https://quiettablegames.net/de/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -32,7 +32,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/es/</loc>
+  <url><loc>https://quiettablegames.net/es/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -40,20 +40,20 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/mahjong/</loc></url>
-  <url><loc>https://quiettablegames.net/mahjong/privacy.html</loc></url>
-  <url><loc>https://quiettablegames.net/mahjong/terms.html</loc></url>
-  <url><loc>https://quiettablegames.net/mahjong/ja/privacy.html</loc></url>
-  <url><loc>https://quiettablegames.net/mahjong/ja/terms.html</loc></url>
-  <url><loc>https://quiettablegames.net/mahjong/fr/privacy.html</loc></url>
-  <url><loc>https://quiettablegames.net/mahjong/fr/terms.html</loc></url>
-  <url><loc>https://quiettablegames.net/gamesclub/</loc></url>
-  <url><loc>https://quiettablegames.net/gamesclub/privacy.html</loc></url>
-  <url><loc>https://quiettablegames.net/gamesclub/terms.html</loc></url>
-  <url><loc>https://quiettablegames.net/solitaire/</loc></url>
-  <url><loc>https://quiettablegames.net/solitaire/privacy.html</loc></url>
-  <url><loc>https://quiettablegames.net/solitaire/terms.html</loc></url>
-  <url><loc>https://quiettablegames.net/salvo/</loc></url>
-  <url><loc>https://quiettablegames.net/salvo/privacy.html</loc></url>
-  <url><loc>https://quiettablegames.net/salvo/terms.html</loc></url>
+  <url><loc>https://quiettablegames.net/mahjong/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/terms.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/ja/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/ja/terms.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/fr/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/fr/terms.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/gamesclub/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://quiettablegames.net/gamesclub/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/gamesclub/terms.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/solitaire/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://quiettablegames.net/solitaire/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/solitaire/terms.html</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://quiettablegames.net/salvo/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://quiettablegames.net/salvo/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://quiettablegames.net/salvo/terms.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
