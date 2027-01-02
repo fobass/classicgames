@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://quiettablegames.net/</loc><lastmod>2027-01-01</lastmod>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://quiettablegames.net/</loc><lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
+  <image:image><image:loc>https://quiettablegames.net/images/quiet-table-games-logo.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/mahjong-garden-solitaire-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/quiet-table-solitaire-mahjong-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/solitaire-fireside-klondike-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/salvo-sea-battle-icon.png</image:loc></image:image></url>
+  <url><loc>https://quiettablegames.net/ja/</loc><lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -8,7 +16,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/ja/</loc><lastmod>2026-12-29</lastmod>
+  <url><loc>https://quiettablegames.net/fr/</loc><lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -16,7 +24,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/fr/</loc><lastmod>2026-12-29</lastmod>
+  <url><loc>https://quiettablegames.net/de/</loc><lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -24,7 +32,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/de/</loc><lastmod>2026-12-29</lastmod>
+  <url><loc>https://quiettablegames.net/es/</loc><lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
@@ -32,35 +40,27 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
   </url>
-  <url><loc>https://quiettablegames.net/es/</loc><lastmod>2026-12-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://quiettablegames.net/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://quiettablegames.net/ja/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://quiettablegames.net/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://quiettablegames.net/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://quiettablegames.net/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiettablegames.net/"/>
-  </url>
-  <url><loc>https://quiettablegames.net/mahjong/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://quiettablegames.net/images/mahjong-garden-solitaire-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/mahjong-garden-solitaire-board.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/mahjong-garden-solitaire-garden.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/mahjong-garden-solitaire-layouts.png</image:loc></image:image></url>
   <url><loc>https://quiettablegames.net/mahjong/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/mahjong/terms.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/terms.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://quiettablegames.net/mahjong/ja/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/mahjong/ja/terms.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/ja/terms.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://quiettablegames.net/mahjong/fr/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/mahjong/fr/terms.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/gamesclub/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong/fr/terms.html</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/gamesclub/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://quiettablegames.net/images/quiet-table-solitaire-mahjong-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/quiet-table-solitaire-mahjong-klondike.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/quiet-table-solitaire-mahjong-sudoku.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/quiet-table-solitaire-mahjong-home.png</image:loc></image:image></url>
   <url><loc>https://quiettablegames.net/gamesclub/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://quiettablegames.net/gamesclub/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://quiettablegames.net/solitaire/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quiettablegames.net/solitaire/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://quiettablegames.net/images/solitaire-fireside-klondike-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/solitaire-fireside-klondike-klondike.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/solitaire-fireside-klondike-spider.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/solitaire-fireside-klondike-freecell.png</image:loc></image:image></url>
   <url><loc>https://quiettablegames.net/solitaire/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/solitaire/terms.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/salvo/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://quiettablegames.net/salvo/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/salvo/terms.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://quiettablegames.net/mahjong-without-ads/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://quiettablegames.net/big-card-solitaire/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://quiettablegames.net/games-for-parents-ipad/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://quiettablegames.net/games-without-wifi-or-account/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://quiettablegames.net/freecell-and-spider-without-ads/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://quiettablegames.net/mahjong-every-board-can-be-won/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://quiettablegames.net/games-that-dont-collect-data/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quiettablegames.net/solitaire/terms.html</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/salvo/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://quiettablegames.net/images/salvo-sea-battle-icon.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/salvo-sea-battle-battle.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/salvo-sea-battle-review.png</image:loc></image:image><image:image><image:loc>https://quiettablegames.net/images/salvo-sea-battle-ipad.png</image:loc></image:image></url>
+  <url><loc>https://quiettablegames.net/salvo/privacy.html</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/salvo/terms.html</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong-without-ads/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/big-card-solitaire/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/games-for-parents-ipad/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/games-without-wifi-or-account/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/freecell-and-spider-without-ads/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/mahjong-every-board-can-be-won/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://quiettablegames.net/games-that-dont-collect-data/</loc><lastmod>2027-01-02</lastmod></url>
 </urlset>

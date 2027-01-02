@@ -24,214 +24,338 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://quiettablegames.net/es/#page",
+   "url": "https://quiettablegames.net/es/",
+   "inLanguage": "es",
+   "isPartOf": {
+    "@id": "https://quiettablegames.net/#site"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://quiettablegames.net/#site",
+   "url": "https://quiettablegames.net/",
+   "name": "Quiet Table Games",
+   "publisher": {
+    "@id": "https://quiettablegames.net/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://quiettablegames.net/#org",
+   "name": "Quiet Table Games",
+   "url": "https://quiettablegames.net/",
+   "description": "Un estudio independiente que crea juegos clásicos tranquilos para iPhone y iPad, sin anuncios y sin rastreo.",
+   "email": "hello@quiettablegames.net",
+   "sameAs": [
+    "https://www.instagram.com/quiettablegames/",
+    "https://www.facebook.com/profile.php?id=61596415217394"
+   ],
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://quiettablegames.net/#logo",
+    "url": "https://quiettablegames.net/images/quiet-table-games-logo.png",
+    "width": 512,
+    "height": 512,
+    "caption": "Quiet Table Games"
+   },
+   "image": {
+    "@id": "https://quiettablegames.net/#logo"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "name": "Juegos de Quiet Table Games",
+   "itemListElement": [
     {
-      "@type": "WebPage",
-      "@id": "https://quiettablegames.net/es/#page",
-      "url": "https://quiettablegames.net/es/",
-      "inLanguage": "es",
-      "isPartOf": {
-        "@id": "https://quiettablegames.net/#site"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://quiettablegames.net/#site",
-      "url": "https://quiettablegames.net/",
-      "name": "Quiet Table Games",
-      "publisher": {
-        "@id": "https://quiettablegames.net/#org"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://quiettablegames.net/#org",
-      "name": "Quiet Table Games",
-      "url": "https://quiettablegames.net/",
-      "description": "Un estudio independiente que crea juegos clásicos tranquilos para iPhone y iPad, sin anuncios y sin rastreo.",
-      "email": "hello@quiettablegames.net",
-      "sameAs": [
-        "https://www.instagram.com/quiettablegames/"
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "Juegos de Quiet Table Games",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "item": {
-            "@type": "VideoGame",
-            "name": "Mahjong Garden: Solitario",
-            "url": "https://apps.apple.com/app/id6824537833",
-            "gamePlatform": [
-              "iPhone",
-              "iPad"
-            ],
-            "applicationCategory": "Game",
-            "genre": [
-              "Puzzle",
-              "Mahjong solitaire"
-            ],
-            "publisher": {
-              "@id": "https://quiettablegames.net/#org"
-            }
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@type": "VideoGame",
-            "name": "Quiet Table: Solitario Mahjong",
-            "url": "https://apps.apple.com/app/id6834672855",
-            "gamePlatform": [
-              "iPhone",
-              "iPad"
-            ],
-            "applicationCategory": "Game",
-            "genre": [
-              "Card",
-              "Puzzle"
-            ],
-            "publisher": {
-              "@id": "https://quiettablegames.net/#org"
-            }
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@type": "VideoGame",
-            "name": "Solitario: Fireside Klondike",
-            "url": "https://apps.apple.com/app/id6831992906",
-            "gamePlatform": [
-              "iPhone",
-              "iPad"
-            ],
-            "applicationCategory": "Game",
-            "genre": [
-              "Card",
-              "Solitaire"
-            ],
-            "publisher": {
-              "@id": "https://quiettablegames.net/#org"
-            }
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "item": {
-            "@type": "VideoGame",
-            "name": "Salvo: Hundir la flota",
-            "url": "https://apps.apple.com/app/id6819540210",
-            "gamePlatform": [
-              "iPhone",
-              "iPad"
-            ],
-            "applicationCategory": "Game",
-            "genre": [
-              "Board",
-              "Strategy"
-            ],
-            "publisher": {
-              "@id": "https://quiettablegames.net/#org"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Sus juegos tienen anuncios?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Ninguno de nuestros juegos muestra anuncios: ni banners, ni vídeos, ni ventanas emergentes. Y nunca los mostrará."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Recogen mis datos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Nuestros juegos no tienen cuentas, ni analíticas, ni rastreo. Tus partidas y tu progreso se quedan en tu dispositivo, o en tu propio iCloud si lo usas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Necesito wifi o una cuenta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Todos los juegos funcionan por completo sin conexión, en casa, en un avión o en un tren, y no hay cuenta, registro ni correo que dar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Son buenos para personas mayores o para ojos cansados?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Diseñamos pensando en la comodidad: fichas y cartas grandes y claras, texto grande, colores tranquilos, sin temporizadores que presionen y opciones como el modo grande y colores aptos para daltonismo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué juego puedo poner en el iPad de mi madre o mi padre?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cualquiera de los nuestros: piezas grandes y claras, ningún anuncio que tocar por error, nada en lo que registrarse, y funcionan sin conexión. A quien le encante el mahjong, Mahjong Garden; a quien le guste cambiar de juego, Quiet Table, con solitario, mahjong y sudoku en una sola app."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Hay alguna app de solitario o mahjong con cartas grandes y sin anuncios?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí: todas las nuestras. Quiet Table y Fireside Solitaire tienen cartas grandes para Klondike, Spider y FreeCell, y Mahjong Garden tiene fichas grandes y claras. Ninguna muestra ni un solo anuncio."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Se pueden ganar todas las partidas?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Los tableros de Mahjong Garden y las partidas de Fireside Solitaire se comprueban para que se puedan ganar, igual que cada reto diario de Quiet Table. Deshacer siempre es gratis cuando quieres intentarlo otra vez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo ganan dinero sin anuncios?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cada juego individual se puede jugar por completo sin pagar. Si uno te gusta, puedes desbloquear más diseños y estilos con una compra única, justa y bien explicada. Sus pistas, deshacer y el juego en sí nunca se venden. Quiet Table, en cambio, es una suscripción, y puedes probarlo una semana primero."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Mi familia puede compartir una compra?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Las compras que desbloquean contenido funcionan con En familia de Apple, así que una sola compra puede servir para tu familia."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Elijo Quiet Table o un solo juego?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Si te encanta un juego, quédate con ese: Mahjong Garden, por ejemplo, se puede jugar por completo sin pagar, y una compra única desbloquea el resto. Si te gusta cambiar de juego, Quiet Table reúne varios clásicos en una app con una sola suscripción, y puedes probarlo una semana primero."
-          }
-        }
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": [
+       "VideoGame",
+       "MobileApplication"
       ],
-      "inLanguage": "es"
+      "name": "Mahjong Garden: Solitario",
+      "url": "https://apps.apple.com/app/id6824537833",
+      "gamePlatform": [
+       "iPhone",
+       "iPad"
+      ],
+      "applicationCategory": "GameApplication",
+      "genre": [
+       "Puzzle",
+       "Mahjong solitaire"
+      ],
+      "publisher": {
+       "@id": "https://quiettablegames.net/#org"
+      },
+      "operatingSystem": "iOS",
+      "image": "https://quiettablegames.net/images/mahjong-garden-solitaire-icon.png",
+      "screenshot": [
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/mahjong-garden-solitaire-board.png",
+        "caption": "Mahjong Garden: Solitaire — big tiles, no timer",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/mahjong-garden-solitaire-garden.png",
+        "caption": "Mahjong Garden: Solitaire — the garden on the home screen",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/mahjong-garden-solitaire-layouts.png",
+        "caption": "Mahjong Garden: Solitaire — choosing a layout",
+        "width": 720,
+        "height": 1565
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": [
+       "VideoGame",
+       "MobileApplication"
+      ],
+      "name": "Quiet Table: Solitario Mahjong",
+      "url": "https://apps.apple.com/app/id6834672855",
+      "gamePlatform": [
+       "iPhone",
+       "iPad"
+      ],
+      "applicationCategory": "GameApplication",
+      "genre": [
+       "Card",
+       "Puzzle"
+      ],
+      "publisher": {
+       "@id": "https://quiettablegames.net/#org"
+      },
+      "operatingSystem": "iOS",
+      "image": "https://quiettablegames.net/images/quiet-table-solitaire-mahjong-icon.png",
+      "screenshot": [
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/quiet-table-solitaire-mahjong-klondike.png",
+        "caption": "Quiet Table: Solitaire Mahjong — Klondike in Large mode",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/quiet-table-solitaire-mahjong-sudoku.png",
+        "caption": "Quiet Table: Solitaire Mahjong — Sudoku with a hint explained in words",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/quiet-table-solitaire-mahjong-home.png",
+        "caption": "Quiet Table: Solitaire Mahjong — today's puzzle on the home screen",
+        "width": 720,
+        "height": 1565
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": [
+       "VideoGame",
+       "MobileApplication"
+      ],
+      "name": "Solitario: Fireside Klondike",
+      "url": "https://apps.apple.com/app/id6831992906",
+      "gamePlatform": [
+       "iPhone",
+       "iPad"
+      ],
+      "applicationCategory": "GameApplication",
+      "genre": [
+       "Card",
+       "Solitaire"
+      ],
+      "publisher": {
+       "@id": "https://quiettablegames.net/#org"
+      },
+      "operatingSystem": "iOS",
+      "image": "https://quiettablegames.net/images/solitaire-fireside-klondike-icon.png",
+      "screenshot": [
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/solitaire-fireside-klondike-klondike.png",
+        "caption": "Solitaire: Fireside Klondike — Klondike with big corner numbers",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/solitaire-fireside-klondike-spider.png",
+        "caption": "Solitaire: Fireside Klondike — one-suit Spider",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/solitaire-fireside-klondike-freecell.png",
+        "caption": "Solitaire: Fireside Klondike — FreeCell, every card face up",
+        "width": 720,
+        "height": 1565
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": [
+       "VideoGame",
+       "MobileApplication"
+      ],
+      "name": "Salvo: Hundir la flota",
+      "url": "https://apps.apple.com/app/id6819540210",
+      "gamePlatform": [
+       "iPhone",
+       "iPad"
+      ],
+      "applicationCategory": "GameApplication",
+      "genre": [
+       "Board",
+       "Strategy"
+      ],
+      "publisher": {
+       "@id": "https://quiettablegames.net/#org"
+      },
+      "operatingSystem": "iOS",
+      "image": "https://quiettablegames.net/images/salvo-sea-battle-icon.png",
+      "screenshot": [
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/salvo-sea-battle-battle.png",
+        "caption": "Salvo: Sea Battle — a battle against the computer",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/salvo-sea-battle-review.png",
+        "caption": "Salvo: Sea Battle — the computer's heat map after a match",
+        "width": 720,
+        "height": 1565
+       },
+       {
+        "@type": "ImageObject",
+        "url": "https://quiettablegames.net/images/salvo-sea-battle-ipad.png",
+        "caption": "Salvo: Sea Battle — both boards on one iPad screen",
+        "width": 720,
+        "height": 960
+       }
+      ]
+     }
     }
-  ]
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Sus juegos tienen anuncios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Ninguno de nuestros juegos muestra anuncios: ni banners, ni vídeos, ni ventanas emergentes. Y nunca los mostrará."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Recogen mis datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Nuestros juegos no tienen cuentas, ni analíticas, ni rastreo. Tus partidas y tu progreso se quedan en tu dispositivo, o en tu propio iCloud si lo usas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito wifi o una cuenta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Todos los juegos funcionan por completo sin conexión, en casa, en un avión o en un tren, y no hay cuenta, registro ni correo que dar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Son buenos para personas mayores o para ojos cansados?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Diseñamos pensando en la comodidad: fichas grandes, cartas claras, texto grande, colores tranquilos, sin temporizadores que presionen y opciones como el modo grande y colores aptos para daltonismo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué juego puedo poner en el iPad de mi madre o mi padre?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cualquiera de los nuestros: piezas grandes y claras, ningún anuncio que tocar por error, nada en lo que registrarse, y funcionan sin conexión. A quien le encante el mahjong, Mahjong Garden; a quien le guste cambiar de juego, Quiet Table, con solitario, mahjong y sudoku en una sola app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay alguna app de solitario o mahjong fácil de ver y sin anuncios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí: todas las nuestras. Quiet Table y Fireside Solitaire tienen cartas claras con números grandes para Klondike, Spider y FreeCell, y Mahjong Garden tiene fichas grandes y claras, con un número en la esquina de cada ficha numerada. Ninguna muestra ni un solo anuncio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Se pueden ganar todas las partidas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los tableros de Mahjong Garden y las partidas de Fireside Solitaire (excepto el Spider de cuatro palos) se comprueban para que se puedan ganar, igual que cada reto diario de Quiet Table. Deshacer siempre es gratis cuando quieres intentarlo otra vez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo ganan dinero sin anuncios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cada juego individual se puede jugar por completo sin pagar. Si uno te gusta, puedes desbloquear más diseños y estilos con una compra única, justa y bien explicada. Sus pistas, deshacer y el juego en sí nunca se venden. Quiet Table, en cambio, es una membresía, y puedes probarla una semana primero."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Mi familia puede compartir una compra?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Las compras que desbloquean contenido funcionan con En familia de Apple, así que una sola compra puede servir para tu familia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Elijo Quiet Table o un solo juego?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si te encanta un juego, quédate con ese: Mahjong Garden, por ejemplo, se puede jugar por completo sin pagar, y una compra única desbloquea el resto. Si te gusta cambiar de juego, Quiet Table reúne varios clásicos en una app con una sola membresía, y puedes probarlo una semana primero."
+     }
+    }
+   ],
+   "inLanguage": "es"
+  }
+ ]
 }
 </script>
 
@@ -533,27 +657,27 @@
           <div class="game-body">
             <span class="badge">El favorito</span>
             <div class="game-head">
-              <div class="icon" aria-hidden="true"><img src="../icons/mahjong-garden.webp" alt="" width="76" height="76"></div>
+              <div class="icon"><img src="../images/mahjong-garden-solitaire-icon.png" alt="Mahjong Garden: Solitario" width="76" height="76"></div>
               <div>
                 <h3 id="g-mahjong">Mahjong Garden: Solitario</h3>
                 <p class="tag">Fichas grandes · Sin anuncios · Sin conexión</p>
               </div>
             </div>
-            <p>El clásico mahjong solitario con fichas grandes y fáciles de leer. Cada victoria planta algo en tu jardín, que cambia con las estaciones y nunca se marchita. Un jardinero amable te acompaña, y todos los tableros tienen solución.</p>
+            <p>El clásico mahjong solitario, fácil de leer: un número grande en la esquina de cada ficha numerada, mucho contraste y fichas atenuadas mientras aún no puedes quitarlas. Cada victoria planta algo en tu jardín, que cambia con las estaciones y nunca se marchita. Un jardinero amable te acompaña, y todos los tableros tienen solución.</p>
             <ul class="feat" aria-label="Lo más destacado">
               <li>Reto diario</li><li>Un jardín que crece</li><li>Todas las partidas con solución</li><li>Pistas y deshacer sin límite</li><li>Más de 20 idiomas</li>
             </ul>
             <a class="store" href="https://apps.apple.com/app/id6824537833" rel="noopener">Ver en el App Store <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="shot" aria-hidden="true"><img src="../shots/mahjong-garden.webp" alt="" width="1200" height="900" loading="lazy"></div>
+          <div class="shot"><img src="../shots/mahjong-garden.webp" alt="Mahjong Garden: Solitario" width="1200" height="900" loading="lazy"></div>
         </article>
 
         <article class="game" id="games-club" aria-labelledby="g-club">
           <div class="game-head">
-            <div class="icon" aria-hidden="true"><img src="../icons/games-club.webp" alt="" width="76" height="76"></div>
+            <div class="icon"><img src="../images/quiet-table-solitaire-mahjong-icon.png" alt="Quiet Table: Solitario Mahjong" width="76" height="76"></div>
             <div>
               <h3 id="g-club">Quiet Table</h3>
-              <p class="tag">Solitario, Mahjong, Sudoku y más</p>
+              <p class="tag">Solitario, Mahjong y Sudoku</p>
             </div>
           </div>
           <p>Un club tranquilo de juegos clásicos en un solo lugar. Elige un juego según tu ánimo, con un reto diario esperándote cada día.</p>
@@ -563,20 +687,20 @@
 
         <article class="game" id="fireside-klondike" aria-labelledby="g-fireside">
           <div class="game-head">
-            <div class="icon" aria-hidden="true"><img src="../icons/fireside-klondike.webp" alt="" width="76" height="76"></div>
+            <div class="icon"><img src="../images/solitaire-fireside-klondike-icon.png" alt="Solitario: Fireside Klondike" width="76" height="76"></div>
             <div>
               <h3 id="g-fireside">Solitario: Fireside Klondike</h3>
-              <p class="tag">Cartas grandes · Todas las partidas con solución</p>
+              <p class="tag">Números grandes · Partidas con solución</p>
             </div>
           </div>
-          <p>El clásico solitario Klondike, junto al fuego. Cartas grandes que se leen de un vistazo y partidas que siempre tienen solución.</p>
-          <ul class="feat" aria-label="Lo más destacado"><li>Cartas grandes</li><li>Partidas con solución</li><li>Sin conexión</li></ul>
+          <p>El clásico solitario Klondike, junto al fuego. Cartas claras que se leen de un vistazo y todas las partidas tienen solución, excepto el Spider de cuatro palos.</p>
+          <ul class="feat" aria-label="Lo más destacado"><li>Números grandes</li><li>Partidas con solución</li><li>Sin conexión</li></ul>
           <a class="store" href="https://apps.apple.com/app/id6831992906" rel="noopener">Ver en el App Store <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="game" id="salvo" aria-labelledby="g-salvo">
           <div class="game-head">
-            <div class="icon" aria-hidden="true"><img src="../icons/salvo.webp" alt="" width="76" height="76"></div>
+            <div class="icon"><img src="../images/salvo-sea-battle-icon.png" alt="Salvo: Hundir la flota" width="76" height="76"></div>
             <div>
               <h3 id="g-salvo">Salvo: Hundir la flota</h3>
               <p class="tag">El clásico hundir la flota</p>
@@ -592,14 +716,14 @@
     <section class="club" aria-labelledby="club-title">
       <div>
         <p class="eyebrow">¿Te gusta un poco de todo?</p>
-        <h2 id="club-title">Todos nuestros juegos tranquilos, en un club.</h2>
-        <p>Quiet Table reúne solitario, mahjong, sudoku y más en un lugar tranquilo. Elige el juego que va con tu ánimo de hoy, con un reto diario esperándote, sin anuncios y sin rastreo.</p>
+        <h2 id="club-title">Varios clásicos tranquilos, en un club.</h2>
+        <p>Quiet Table reúne solitario, mahjong y sudoku en un lugar tranquilo. Elige el juego que va con tu ánimo de hoy, con un reto diario esperándote, sin anuncios y sin rastreo.</p>
         <a class="cta" href="https://apps.apple.com/app/id6834672855" rel="noopener">Ver Quiet Table <span aria-hidden="true">↗</span></a>
         <a class="more" href="#faq-club">¿El club o un solo juego?</a>
       </div>
       <ul aria-label="Por qué Quiet Table">
         <li><strong>Varios clásicos, una app.</strong> Cambia de juego según tu ánimo.</li>
-        <li><strong>Una suscripción, todos los juegos.</strong> Con el tiempo se suman juegos nuevos.</li>
+        <li><strong>Una membresía, todos los juegos de Quiet Table.</strong> Con el tiempo se suman juegos nuevos.</li>
         <li><strong>El reto del día siempre es gratis,</strong> pistas incluidas.</li>
         <li><strong>Pruébalo una semana entera</strong> antes de decidir.</li>
         <li><strong>Mensual, anual o un solo pago para siempre.</strong> Tú eliges, todo bien explicado.</li>
@@ -642,7 +766,7 @@
         <div class="person">
           <span class="who">La familia que cuida</span>
           <h3>Un juego para mamá o papá</h3>
-          <p>Buscas algo amable para el teléfono o el iPad de tus padres: cartas y fichas grandes, sin anuncios, sin trampas, nada que comprar por error y ninguna cuenta que crear. Con En familia, una sola compra puede servir para toda la familia.</p>
+          <p>Buscas algo amable para el teléfono o el iPad de tus padres: cartas claras y fichas grandes, sin anuncios, sin trampas, nada que comprar por error y ninguna cuenta que crear. Con En familia, una sola compra puede servir para toda la familia.</p>
         </div>
         <div class="person">
           <span class="who">Los hartos de anuncios</span>
@@ -674,7 +798,7 @@
         </div>
         <div class="value">
           <h3>Nunca sin salida</h3>
-          <p>Comprobamos los tableros de Mahjong Garden y los repartos de Fireside Klondike para que tengan solución. Si un movimiento cierra el camino, te lo decimos y te ayudamos a volver.</p>
+          <p>Comprobamos los tableros de Mahjong Garden para que tengan solución, y también los repartos de Fireside Klondike (excepto el Spider de cuatro palos). Si un movimiento cierra el camino, te lo decimos y te ayudamos a volver.</p>
         </div>
         <div class="value">
           <h3>Para toda la familia</h3>
@@ -688,13 +812,13 @@
       <details><summary>¿Sus juegos tienen anuncios?</summary><p>No. Ninguno de nuestros juegos muestra anuncios: ni banners, ni vídeos, ni ventanas emergentes. Y nunca los mostrará.</p></details>
       <details><summary>¿Recogen mis datos?</summary><p>No. Nuestros juegos no tienen cuentas, ni analíticas, ni rastreo. Tus partidas y tu progreso se quedan en tu dispositivo, o en tu propio iCloud si lo usas.</p></details>
       <details><summary>¿Necesito wifi o una cuenta?</summary><p>No. Todos los juegos funcionan por completo sin conexión, en casa, en un avión o en un tren, y no hay cuenta, registro ni correo que dar.</p></details>
-      <details><summary>¿Son buenos para personas mayores o para ojos cansados?</summary><p>Sí. Diseñamos pensando en la comodidad: fichas y cartas grandes y claras, texto grande, colores tranquilos, sin temporizadores que presionen y opciones como el modo grande y colores aptos para daltonismo.</p></details>
+      <details><summary>¿Son buenos para personas mayores o para ojos cansados?</summary><p>Sí. Diseñamos pensando en la comodidad: fichas grandes, cartas claras, texto grande, colores tranquilos, sin temporizadores que presionen y opciones como el modo grande y colores aptos para daltonismo.</p></details>
       <details><summary>¿Qué juego puedo poner en el iPad de mi madre o mi padre?</summary><p>Cualquiera de los nuestros: piezas grandes y claras, ningún anuncio que tocar por error, nada en lo que registrarse, y funcionan sin conexión. A quien le encante el mahjong, Mahjong Garden; a quien le guste cambiar de juego, Quiet Table, con solitario, mahjong y sudoku en una sola app.</p></details>
-      <details><summary>¿Hay alguna app de solitario o mahjong con cartas grandes y sin anuncios?</summary><p>Sí: todas las nuestras. Quiet Table y Fireside Solitaire tienen cartas grandes para Klondike, Spider y FreeCell, y Mahjong Garden tiene fichas grandes y claras. Ninguna muestra ni un solo anuncio.</p></details>
-      <details><summary>¿Se pueden ganar todas las partidas?</summary><p>Los tableros de Mahjong Garden y las partidas de Fireside Solitaire se comprueban para que se puedan ganar, igual que cada reto diario de Quiet Table. Deshacer siempre es gratis cuando quieres intentarlo otra vez.</p></details>
-      <details><summary>¿Cómo ganan dinero sin anuncios?</summary><p>Cada juego individual se puede jugar por completo sin pagar. Si uno te gusta, puedes desbloquear más diseños y estilos con una compra única, justa y bien explicada. Sus pistas, deshacer y el juego en sí nunca se venden. Quiet Table, en cambio, es una suscripción, y puedes probarlo una semana primero.</p></details>
+      <details><summary>¿Hay alguna app de solitario o mahjong fácil de ver y sin anuncios?</summary><p>Sí: todas las nuestras. Quiet Table y Fireside Solitaire tienen cartas claras con números grandes para Klondike, Spider y FreeCell, y Mahjong Garden tiene fichas grandes y claras, con un número en la esquina de cada ficha numerada. Ninguna muestra ni un solo anuncio.</p></details>
+      <details><summary>¿Se pueden ganar todas las partidas?</summary><p>Los tableros de Mahjong Garden y las partidas de Fireside Solitaire (excepto el Spider de cuatro palos) se comprueban para que se puedan ganar, igual que cada reto diario de Quiet Table. Deshacer siempre es gratis cuando quieres intentarlo otra vez.</p></details>
+      <details><summary>¿Cómo ganan dinero sin anuncios?</summary><p>Cada juego individual se puede jugar por completo sin pagar. Si uno te gusta, puedes desbloquear más diseños y estilos con una compra única, justa y bien explicada. Sus pistas, deshacer y el juego en sí nunca se venden. Quiet Table, en cambio, es una membresía, y puedes probarla una semana primero.</p></details>
       <details><summary>¿Mi familia puede compartir una compra?</summary><p>Sí. Las compras que desbloquean contenido funcionan con En familia de Apple, así que una sola compra puede servir para tu familia.</p></details>
-      <details id="faq-club"><summary>¿Elijo Quiet Table o un solo juego?</summary><p>Si te encanta un juego, quédate con ese: Mahjong Garden, por ejemplo, se puede jugar por completo sin pagar, y una compra única desbloquea el resto. Si te gusta cambiar de juego, Quiet Table reúne varios clásicos en una app con una sola suscripción, y puedes probarlo una semana primero.</p></details>
+      <details id="faq-club"><summary>¿Elijo Quiet Table o un solo juego?</summary><p>Si te encanta un juego, quédate con ese: Mahjong Garden, por ejemplo, se puede jugar por completo sin pagar, y una compra única desbloquea el resto. Si te gusta cambiar de juego, Quiet Table reúne varios clásicos en una app con una sola membresía, y puedes probarlo una semana primero.</p></details>
     </section>
   </div>
 </main>
@@ -702,10 +826,11 @@
 <footer id="contact">
   <div class="wrap bar">
     <div>
+      <img src="../images/quiet-table-games-logo.png" alt="Logotipo de Quiet Table Games" width="132" height="132" loading="lazy" style="border-radius:20px;display:block;margin:0 0 14px">
       <p style="margin:0 0 6px;font:600 19px/1.3 var(--serif);color:var(--ink)">Quiet Table Games</p>
       <p style="margin:0">¿Preguntas o ideas? Escríbenos: <a href="mailto:hello@quiettablegames.net">hello@quiettablegames.net</a></p>
       <p style="margin:10px 0 0">Síguenos: <a href="https://www.instagram.com/quiettablegames/" rel="noopener">Instagram</a></p>
-      <p style="margin:6px 0 0"><a href="https://www.facebook.com/share/g/14vEcXGN826/" rel="noopener">Únete a nuestro grupo de jugadores en Facebook</a> : retos y consejos cada semana (sobre todo en inglés).</p>
+      <p style="margin:6px 0 0"><a href="https://www.facebook.com/groups/quiettablegames/" rel="noopener">Únete a nuestro grupo de jugadores en Facebook</a> : retos y consejos cada semana (sobre todo en inglés).</p>
     </div>
     <ul aria-label="Pie de página" class="foot-games">
       <li><a href="../mahjong/">Mahjong Garden: Solitario</a> · <a href="../mahjong/privacy.html">Privacidad</a></li>
@@ -715,7 +840,7 @@
       <li><a href="#faq">Preguntas</a></li>
     </ul>
   </div>
-  <div class="wrap"><p style="margin:24px 0 0;font-size:14px">© 2026 Quiet Table Games. Apple, iPhone y iPad son marcas comerciales de Apple Inc.</p></div>
+  <div class="wrap"><p style="margin:24px 0 0;font-size:14px">© 2026–2027 Quiet Table Games. Apple, iPhone y iPad son marcas comerciales de Apple Inc.</p></div>
 </footer>
 <script>
 /* Suggest (never force) the visitor's language. No cookies, no tracking: the choice
